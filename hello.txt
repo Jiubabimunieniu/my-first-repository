@@ -1,0 +1,4 @@
+Hello Github!
+
+This is my first repository.
+I am learning computer science.
