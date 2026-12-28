@@ -1,0 +1,12 @@
+double score;
+    const int standard=60;
+    scanf("%lf", &score);
+if (score>=standard)
+{printf("pass!\n");}
+
+else
+    {printf("loser!\n");}
+    
+printf("Bye!\n");
+
+return 0;
